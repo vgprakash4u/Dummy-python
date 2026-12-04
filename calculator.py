@@ -1,5 +1,5 @@
 APP_NAME = "InventoryTracker"
 VERSION = "1.0.0"
 DEBUG_MODE = True
-TAX_RATE = 0.08
-CURRENCY = "USD"
+TAX_RATE = 0.03
+CURRENCY = "INR"
